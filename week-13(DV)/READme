@@ -175,6 +175,7 @@ This project explores and cleans the Hotel Booking Demand Dataset and performs r
 It identifies cancellation patterns across hotel types, examines the relationship between lead time and cancellations, creates useful features for stay duration and guest counts, and detects outliers in lead time and ADR.
 
 The findings can help hotel management improve reservation planning, understand cancellation behavior, and make better operational decisions.
+
 ## Author:
 S.Veeramanikandan 
 BCA-student
