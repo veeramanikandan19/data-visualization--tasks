@@ -1,0 +1,245 @@
+
+# Week 12: Automobile Data Visualization, Performance & Pricing Trade-Offs
+
+## 1. Introduction
+
+The Automobile Dataset contains technical specifications, engine performance, fuel consumption, vehicle weight and pricing information about different automobile models.
+
+This project uses data visualization techniques to understand the relationship between automobile performance, fuel efficiency and pricing.
+
+Python libraries such as Pandas, NumPy, Matplotlib and Seaborn are used to analyze and visualize the dataset.
+
+## 2. Problem Statement
+
+Automobile manufacturers need to understand the relationship between vehicle performance, fuel efficiency, size and pricing to make effective product-positioning decisions.
+
+The objective of this project is to analyze automobile specifications, compare pricing patterns and identify competitive market opportunities using statistical visualizations.
+
+## 3. Objectives
+
+1. Analyze relationships between horsepower, engine size, curb weight and fuel efficiency.
+2. Compare vehicle prices across different body styles.
+3. Examine pricing differences between petrol and diesel vehicles.
+4. Understand the relationship between engine characteristics and vehicle prices.
+5. Analyze brand-level market positioning.
+6. Identify budget, mid-range and premium automobile segments.
+7. Prepare a competitive market positioning report.
+
+## 4. Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+## 5. Dataset Information
+
+Dataset Name: automobile_cleaned.csv
+
+Source: Preprocessed Automobile Dataset from Week 11.
+
+The dataset contains automobile information such as:
+
+- Make
+- Fuel Type
+- Body Style
+- Engine Type
+- Engine Size
+- Horsepower
+- Curb Weight
+- City MPG
+- Highway MPG
+- Combined MPG
+- Power-to-Weight Ratio
+- Price
+
+## 6. Tasks Performed
+
+### Task 1: Load the Preprocessed Dataset
+
+Loaded the cleaned automobile dataset generated in Week 11 using Pandas.
+
+Displayed:
+- First five records.
+- Dataset dimensions.
+- Column names.
+- Numerical and categorical data types.
+- Availability of power_to_weight_ratio and combined_mpg.
+
+### Task 2: Horsepower vs Price Analysis
+
+Visualization: Scatter Plot
+
+Created a scatter plot comparing horsepower and automobile prices.
+
+- X-axis: Horsepower
+- Y-axis: Price
+- Color: Fuel Type
+
+This visualization helps identify the relationship between engine performance and automobile pricing.
+
+### Task 3: Engine Size vs City MPG Analysis
+
+Visualization: Scatter Plot
+
+Created a scatter plot comparing engine size and city fuel efficiency.
+
+- X-axis: Engine Size
+- Y-axis: City MPG
+- Color: Fuel Type
+
+This analysis helps understand the relationship between engine displacement and fuel economy.
+
+### Task 4: Price Distribution Across Body Styles
+
+Visualization: Box Plot
+
+Created a box plot to compare automobile prices across different body styles.
+
+Body styles include:
+- Sedan
+- Hatchback
+- Convertible
+- Hardtop
+- Wagon
+
+The visualization helps identify median prices, price variations and unusual observations.
+
+### Task 5: Fuel Type and Engine Type Pricing Analysis
+
+Visualization: Grouped Bar Chart
+
+Grouped automobiles based on fuel type and engine type.
+
+Calculated average automobile prices and compared pricing patterns across different engine configurations.
+
+### Task 6: Technical Specification Correlation Heatmap
+
+Visualization: Correlation Heatmap
+
+Calculated the Pearson correlation matrix for numerical automobile specifications.
+
+The selected attributes include:
+
+- Engine Size
+- Horsepower
+- Curb Weight
+- Wheel Base
+- Length
+- Width
+- Height
+- City MPG
+- Highway MPG
+- Combined MPG
+- Power-to-Weight Ratio
+- Price
+
+Used a Seaborn heatmap to display correlation coefficients.
+
+Correlation interpretation:
+
+- Close to +1: Strong positive relationship.
+- Close to -1: Strong negative relationship.
+- Close to 0: Weak linear relationship.
+
+### Task 7: Brand-Level Market Positioning Analysis
+
+Visualization: Bar Chart
+
+Grouped automobiles by manufacturer and calculated:
+
+- Average Price
+- Average Horsepower
+- Average Combined MPG
+
+Sorted manufacturers according to average automobile prices and created a bar chart to compare brand-level pricing.
+
+### Task 8: Performance vs Fuel Efficiency Analysis
+
+Visualization: Bubble Scatter Plot
+
+Created a bubble scatter plot to analyze automobile performance and fuel efficiency.
+
+- X-axis: Horsepower
+- Y-axis: Combined MPG
+- Bubble Size: Curb Weight
+- Color: Fuel Type
+
+This visualization helps identify vehicles that balance engine performance, weight and fuel efficiency.
+
+### Task 9: Competitive Market Positioning Report
+
+Prepared a business-oriented report based on the statistical findings and visualizations.
+
+The report includes:
+
+1. Introduction.
+2. Dataset Overview.
+3. Pricing Analysis.
+4. Engine Performance Analysis.
+5. Fuel Efficiency Analysis.
+6. Technical Specification Analysis.
+7. Brand Positioning.
+8. Performance Trade-Offs.
+9. Business Recommendations.
+10. Conclusion.
+
+## 7. Output Files
+
+The project generates the following outputs:
+
+### Visualization Charts
+
+Seven charts are generated and saved inside the Week12_Charts folder.
+
+1. Horsepower vs Price Scatter Plot.
+2. Engine Size vs City MPG Scatter Plot.
+3. Price Distribution Box Plot.
+4. Fuel Type and Engine Type Grouped Bar Chart.
+5. Technical Specification Correlation Heatmap.
+6. Brand-Level Market Positioning Bar Chart.
+7. Performance vs Fuel Efficiency Bubble Chart.
+
+### Market Positioning Report
+
+Generated file:
+
+Week12_Market_Positioning_Report.txt
+
+This file contains statistical findings and business recommendations.
+
+## 8. How to Run the Project
+
+### Step 1: Install Required Libraries
+
+```bash
+pip install pandas numpy matplotlib seaborn
+```
+
+### Step 2: Keep the Files Together
+
+- automobile_cleaned.csv
+- week12_automobile.py
+- README.md
+
+### Step 3: Run the Python Program
+
+```bash
+python week12_automobile.py
+```
+
+### Step 4: Check the Generated Outputs
+
+After successful execution, the following outputs will be generated:
+
+- Week12_Charts/
+- Week12_Market_Positioning_Report.txt
+
+## 9. Conclusion
+
+This project successfully demonstrates automobile data visualization, performance analysis, fuel efficiency comparison and pricing analysis using Python.
+
+Different visualization techniques help identify relationships between automobile specifications, engine performance, fuel consumption and selling prices.
+
+The analysis also provides useful insights into brand-level market positioning and competitive automobile market opportunities.
